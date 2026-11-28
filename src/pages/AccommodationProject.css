@@ -1,0 +1,352 @@
+
+/* =====================================
+   SMARTSTAY PROJECT PAGE
+===================================== */
+
+.accommodation-project {
+  background: var(--ivory);
+}
+
+.accommodation-hero {
+  padding-top: 65px;
+  padding-bottom: 80px;
+}
+
+.accommodation-hero h1 {
+  max-width: 1050px;
+}
+
+.accommodation-hero-note {
+  max-width: 650px;
+  margin-top: 40px;
+  padding: 20px 24px;
+  border-left: 2px solid var(--pink);
+  background: var(--beige);
+}
+
+.accommodation-hero-note span,
+.output-card-label {
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.7px;
+}
+
+.accommodation-hero-note p {
+  color: var(--charcoal);
+  font-family: Georgia, serif;
+  font-size: 20px;
+  line-height: 1.6;
+  margin: 10px 0 0;
+}
+
+/* Problem and solution */
+
+.accommodation-problem {
+  background: var(--beige);
+}
+
+.accommodation-problem-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 45px;
+  border: 1px solid var(--line);
+}
+
+.accommodation-problem-grid article {
+  padding: 38px;
+  background: var(--ivory);
+}
+
+.accommodation-problem-grid article + article {
+  border-left: 1px solid var(--line);
+}
+
+.accommodation-problem-grid article > span {
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.accommodation-problem-grid h3 {
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 22px 0;
+  color: var(--charcoal);
+}
+
+.accommodation-problem-grid ul {
+  padding-left: 20px;
+}
+
+.accommodation-problem-grid li {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 8px;
+}
+
+/* Workflow diagram */
+
+.accommodation-diagram-section {
+  background: var(--ivory);
+}
+
+.accommodation-workflow-figure {
+  margin: 45px 0 0;
+  padding: 25px;
+  border: 1px solid var(--line);
+  background: #FFFFFF;
+}
+
+.accommodation-workflow-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 850px;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.accommodation-workflow-figure figcaption {
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  color: var(--grey);
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+/* Implementation */
+
+.accommodation-implementation {
+  background: var(--beige);
+}
+
+.accommodation-step-list {
+  margin-top: 45px;
+  border-top: 1px solid var(--line);
+}
+
+.accommodation-step {
+  display: grid;
+  grid-template-columns: 75px 1fr;
+  gap: 25px;
+  padding: 38px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.accommodation-step-number {
+  color: var(--pink);
+  font-size: 13px;
+  letter-spacing: 1.5px;
+}
+
+.accommodation-step-content h3 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  font-weight: 400;
+  margin: 0 0 15px;
+  color: var(--charcoal);
+}
+
+.accommodation-step-content > p {
+  max-width: 850px;
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.accommodation-step-content ul {
+  padding-left: 20px;
+  margin-top: 20px;
+}
+
+.accommodation-step-content li {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 4px;
+}
+
+/* AI agent */
+
+.accommodation-ai-section {
+  background: var(--ivory);
+}
+
+/* Final output */
+
+.accommodation-output-section {
+  background: var(--beige);
+}
+
+.accommodation-output-card {
+  max-width: 780px;
+  margin-top: 40px;
+  padding: 38px;
+  background: var(--ivory);
+  border: 1px solid var(--line);
+}
+
+.accommodation-output-card h3 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: 400;
+  margin: 22px 0 14px;
+  color: var(--charcoal);
+}
+
+.accommodation-output-card > p {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.output-example {
+  margin-top: 25px;
+  padding: 24px;
+  background: #F1ECE6;
+}
+
+.output-example > span {
+  display: block;
+  margin-bottom: 18px;
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.output-example p {
+  color: var(--charcoal);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.output-example-divider {
+  height: 1px;
+  background: var(--line);
+  margin: 17px 0;
+}
+
+.output-note {
+  display: block;
+  margin-top: 18px;
+  color: var(--grey);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* Learning */
+
+.accommodation-learning {
+  background: var(--ivory);
+}
+
+.accommodation-learning-list {
+  margin-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
+.accommodation-learning-item,
+.accommodation-future-item {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 20px;
+  padding: 23px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.accommodation-learning-item span,
+.accommodation-future-item span {
+  color: var(--pink);
+  font-size: 12px;
+}
+
+.accommodation-learning-item p,
+.accommodation-future-item p {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Future scope */
+
+.accommodation-future {
+  background: var(--beige);
+}
+
+.accommodation-future-list {
+  margin-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
+.accommodation-footer {
+  background: var(--ivory);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .accommodation-hero {
+    padding-top: 55px;
+  }
+
+  .accommodation-problem-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .accommodation-problem-grid article + article {
+    border-left: none;
+    border-top: 1px solid var(--line);
+  }
+
+  .accommodation-problem-grid article {
+    padding: 28px;
+  }
+
+  .accommodation-step {
+    grid-template-columns: 45px 1fr;
+    gap: 15px;
+  }
+
+  .accommodation-step-content h3 {
+    font-size: 25px;
+  }
+
+  .accommodation-workflow-figure {
+    padding: 12px;
+  }
+
+  .accommodation-output-card {
+    padding: 25px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .accommodation-step {
+    grid-template-columns: 30px 1fr;
+    gap: 12px;
+    padding: 28px 0;
+  }
+
+  .accommodation-learning-item,
+  .accommodation-future-item {
+    grid-template-columns: 35px 1fr;
+    gap: 12px;
+  }
+
+  .accommodation-hero-note {
+    padding: 17px;
+  }
+
+  .accommodation-hero-note p {
+    font-size: 18px;
+  }
+
+}

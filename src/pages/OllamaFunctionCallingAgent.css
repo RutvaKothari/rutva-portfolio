@@ -1,0 +1,406 @@
+
+/* =====================================
+   OLLAMA FUNCTION CALLING PROJECT
+===================================== */
+
+.ollama-project {
+  background: var(--ivory);
+}
+
+.ollama-hero {
+  padding-top: 65px;
+  padding-bottom: 80px;
+}
+
+.ollama-hero h1 {
+  max-width: 1250px;
+}
+
+.ollama-model-note {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 850px;
+  margin-top: 45px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.ollama-model-note > div {
+  padding: 20px 15px 20px 0;
+}
+
+.ollama-model-note > div + div {
+  padding-left: 20px;
+  border-left: 1px solid var(--line);
+}
+
+.ollama-model-note span,
+.ollama-json-card > span,
+.ollama-code-card > span {
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.ollama-model-note p {
+  color: var(--charcoal);
+  font-size: 14px;
+  margin: 10px 0 0;
+}
+
+/* Problem and solution */
+
+.ollama-problem {
+  background: var(--beige);
+}
+
+.ollama-problem-grid,
+.ollama-model-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 45px;
+  border: 1px solid var(--line);
+}
+
+.ollama-problem-grid article,
+.ollama-model-grid article {
+  padding: 38px;
+  background: var(--ivory);
+}
+
+.ollama-problem-grid article + article,
+.ollama-model-grid article + article {
+  border-left: 1px solid var(--line);
+}
+
+.ollama-problem-grid article > span,
+.ollama-model-grid article > span {
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.ollama-problem-grid h3,
+.ollama-model-grid h3 {
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 22px 0;
+  color: var(--charcoal);
+}
+
+.ollama-problem-grid p,
+.ollama-model-grid p {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* Architecture */
+
+.ollama-architecture {
+  background: var(--ivory);
+}
+
+.ollama-flow {
+  max-width: 950px;
+  margin: 45px auto 0;
+}
+
+.ollama-flow-node {
+  padding: 22px;
+  border: 1px solid var(--line);
+  background: #FFFFFF;
+  text-align: center;
+}
+
+.ollama-flow-node h3 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  font-size: 21px;
+  color: var(--charcoal);
+  margin: 8px 0;
+}
+
+.ollama-flow-node p {
+  color: var(--grey);
+  font-size: 12px;
+}
+
+.ollama-flow-node > span {
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.ollama-flow .main-node {
+  max-width: 480px;
+  margin: 0 auto;
+  border-color: #D9C5C9;
+}
+
+.ollama-flow-arrow {
+  text-align: center;
+  padding: 12px;
+  font-size: 23px;
+  color: var(--pink);
+}
+
+.ollama-flow-branches {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.ollama-flow-branch {
+  padding: 22px;
+  border: 1px solid var(--line);
+  background: var(--beige);
+}
+
+.ollama-flow-branch > span {
+  display: block;
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+.ollama-flow-result {
+  padding: 18px;
+  background: #EDE5E0;
+  text-align: center;
+  color: var(--charcoal);
+  font-size: 13px;
+}
+
+/* Implementation */
+
+.ollama-implementation {
+  background: var(--beige);
+}
+
+.ollama-step-list {
+  margin-top: 45px;
+  border-top: 1px solid var(--line);
+}
+
+.ollama-step {
+  display: grid;
+  grid-template-columns: 75px 1fr;
+  gap: 25px;
+  padding: 38px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.ollama-step-number {
+  color: var(--pink);
+  font-size: 13px;
+  letter-spacing: 1.5px;
+}
+
+.ollama-step-content h3 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  font-weight: 400;
+  margin: 0 0 15px;
+  color: var(--charcoal);
+}
+
+.ollama-step-content > p {
+  max-width: 850px;
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.ollama-step-content ul {
+  padding-left: 20px;
+  margin-top: 20px;
+}
+
+.ollama-step-content li {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 4px;
+}
+
+/* Intent classification */
+
+.ollama-intent {
+  background: var(--ivory);
+}
+
+.ollama-json-card,
+.ollama-code-card {
+  max-width: 800px;
+  margin-top: 40px;
+  padding: 30px;
+  background: #F1ECE6;
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.ollama-json-card pre,
+.ollama-code-card pre {
+  margin: 22px 0;
+  white-space: pre-wrap;
+  overflow-x: auto;
+  color: var(--charcoal);
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.ollama-json-card > p,
+.ollama-code-card > p {
+  color: var(--grey);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Python execution */
+
+.ollama-python {
+  background: var(--beige);
+}
+
+.ollama-python-copy {
+  max-width: 850px;
+  margin-top: 30px;
+}
+
+/* Conversational fallback */
+
+.ollama-conversation {
+  background: var(--ivory);
+}
+
+/* Model experimentation */
+
+.ollama-models {
+  background: var(--beige);
+}
+
+/* Learning */
+
+.ollama-learning {
+  background: var(--ivory);
+}
+
+.ollama-learning-list,
+.ollama-future-list {
+  margin-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
+.ollama-learning-item,
+.ollama-future-item {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 20px;
+  padding: 23px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.ollama-learning-item span,
+.ollama-future-item span {
+  color: var(--pink);
+  font-size: 12px;
+}
+
+.ollama-learning-item p,
+.ollama-future-item p {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Future improvements */
+
+.ollama-future {
+  background: var(--beige);
+}
+
+.ollama-footer {
+  background: var(--ivory);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .ollama-hero {
+    padding-top: 55px;
+  }
+
+  .ollama-problem-grid,
+  .ollama-model-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ollama-problem-grid article + article,
+  .ollama-model-grid article + article {
+    border-left: none;
+    border-top: 1px solid var(--line);
+  }
+
+  .ollama-problem-grid article,
+  .ollama-model-grid article {
+    padding: 28px;
+  }
+
+  .ollama-flow-branches {
+    grid-template-columns: 1fr;
+  }
+
+  .ollama-step {
+    grid-template-columns: 45px 1fr;
+    gap: 15px;
+  }
+
+  .ollama-step-content h3 {
+    font-size: 25px;
+  }
+
+  .ollama-model-note {
+    grid-template-columns: 1fr;
+  }
+
+  .ollama-model-note > div + div {
+    padding-left: 0;
+    border-left: none;
+    border-top: 1px solid var(--line);
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .ollama-step {
+    grid-template-columns: 30px 1fr;
+    gap: 12px;
+    padding: 28px 0;
+  }
+
+  .ollama-learning-item,
+  .ollama-future-item {
+    grid-template-columns: 35px 1fr;
+    gap: 12px;
+  }
+
+  .ollama-json-card,
+  .ollama-code-card {
+    padding: 18px;
+  }
+
+  .ollama-json-card pre,
+  .ollama-code-card pre {
+    font-size: 11px;
+  }
+
+}

@@ -1,0 +1,231 @@
+
+/* =====================================
+   GAME OF THRONES PROJECT PAGE
+===================================== */
+
+.got-project {
+  background: var(--ivory);
+}
+
+.got-hero {
+  padding-top: 65px;
+  padding-bottom: 75px;
+}
+
+.got-hero h1 {
+  max-width: 1150px;
+}
+
+/* Workflow */
+
+.got-workflow-section {
+  background: var(--beige);
+}
+
+.got-workflow-list {
+  margin-top: 50px;
+  border-top: 1px solid var(--line);
+}
+
+.got-workflow-card {
+  display: grid;
+  grid-template-columns: 75px 1fr;
+  gap: 25px;
+  padding: 38px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.got-workflow-number {
+  color: var(--pink);
+  font-size: 13px;
+  letter-spacing: 1.5px;
+}
+
+.got-workflow-content h3 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  font-weight: 400;
+  color: var(--charcoal);
+  margin: 0 0 15px;
+}
+
+.got-workflow-content > p {
+  max-width: 850px;
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.got-workflow-content ul {
+  margin-top: 20px;
+  padding-left: 20px;
+}
+
+.got-workflow-content li {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* Technical approach */
+
+.got-technical-section {
+  background: var(--ivory);
+}
+
+.got-tech-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 45px;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.got-tech-card {
+  padding: 35px;
+  min-height: 230px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: var(--ivory);
+  transition: background 0.2s ease;
+}
+
+.got-tech-card:hover {
+  background: #F7F0EF;
+}
+
+.got-tech-card > span {
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  line-height: 1.8;
+}
+
+.got-tech-card h3 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  font-weight: 400;
+  margin: 25px 0 14px;
+}
+
+.got-tech-card p {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* Application */
+
+.got-application-section {
+  background: var(--beige);
+}
+
+.got-text-link {
+  display: inline-block;
+  margin-top: 20px;
+  padding-bottom: 7px;
+  color: var(--charcoal);
+  text-decoration: none;
+  font-size: 13px;
+  border-bottom: 1px solid var(--pink);
+}
+
+/* Learning */
+
+.got-learning-section {
+  background: var(--ivory);
+}
+
+.got-learning-list {
+  margin-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
+.got-learning-item {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 20px;
+  padding: 23px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.got-learning-item span,
+.got-future-item span {
+  color: var(--pink);
+  font-size: 12px;
+}
+
+.got-learning-item p,
+.got-future-item p {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Future improvements */
+
+.got-future-section {
+  background: var(--beige);
+}
+
+.got-future-list {
+  margin-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
+.got-future-item {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 20px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+/* Footer */
+
+.got-footer {
+  background: var(--ivory);
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+
+  .got-hero {
+    padding-top: 55px;
+  }
+
+  .got-workflow-card {
+    grid-template-columns: 45px 1fr;
+    gap: 15px;
+  }
+
+  .got-workflow-content h3 {
+    font-size: 25px;
+  }
+
+  .got-tech-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .got-tech-card {
+    min-height: auto;
+    padding: 28px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .got-workflow-card {
+    grid-template-columns: 30px 1fr;
+    gap: 12px;
+  }
+
+  .got-learning-item,
+  .got-future-item {
+    grid-template-columns: 35px 1fr;
+    gap: 12px;
+  }
+
+}   

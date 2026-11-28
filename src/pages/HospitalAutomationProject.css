@@ -1,0 +1,408 @@
+
+/* =====================================
+   HOSPITAL AUTOMATION PROJECT
+===================================== */
+
+.hospital-project {
+  background: var(--ivory);
+}
+
+.hospital-hero {
+  padding-top: 65px;
+  padding-bottom: 80px;
+}
+
+.hospital-hero h1 {
+  max-width: 1150px;
+}
+
+.hospital-hero-note {
+  max-width: 680px;
+  margin-top: 40px;
+  padding: 20px 24px;
+  border-left: 2px solid var(--pink);
+  background: var(--beige);
+}
+
+.hospital-hero-note span {
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.7px;
+}
+
+.hospital-hero-note p {
+  color: var(--charcoal);
+  font-family: Georgia, serif;
+  font-size: 20px;
+  line-height: 1.6;
+  margin: 10px 0 0;
+}
+
+/* Problem and solution */
+
+.hospital-problem {
+  background: var(--beige);
+}
+
+.hospital-problem-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 45px;
+  border: 1px solid var(--line);
+}
+
+.hospital-problem-grid article {
+  padding: 38px;
+  background: var(--ivory);
+}
+
+.hospital-problem-grid article + article {
+  border-left: 1px solid var(--line);
+}
+
+.hospital-problem-grid article > span {
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.hospital-problem-grid h3 {
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 22px 0;
+  color: var(--charcoal);
+}
+
+.hospital-problem-grid ul {
+  padding-left: 20px;
+}
+
+.hospital-problem-grid li {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 8px;
+}
+
+/* Workflow infographic */
+
+.hospital-diagram-section {
+  background: var(--ivory);
+}
+
+.hospital-workflow-figure,
+.hospital-execution-figure {
+  margin: 45px 0 0;
+  padding: 20px;
+  border: 1px solid var(--line);
+  background: #FFFFFF;
+}
+
+.hospital-workflow-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.hospital-execution-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.hospital-workflow-figure figcaption,
+.hospital-execution-figure figcaption {
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  color: var(--grey);
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+/* Implementation */
+
+.hospital-implementation {
+  background: var(--beige);
+}
+
+.hospital-step-list {
+  margin-top: 45px;
+  border-top: 1px solid var(--line);
+}
+
+.hospital-step {
+  display: grid;
+  grid-template-columns: 75px 1fr;
+  gap: 25px;
+  padding: 38px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.hospital-step-number {
+  color: var(--pink);
+  font-size: 13px;
+  letter-spacing: 1.5px;
+}
+
+.hospital-step-content h3 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  font-weight: 400;
+  margin: 0 0 15px;
+  color: var(--charcoal);
+}
+
+.hospital-step-content > p {
+  max-width: 850px;
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.hospital-step-content ul {
+  padding-left: 20px;
+  margin-top: 20px;
+}
+
+.hospital-step-content li {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 4px;
+}
+
+/* AI classification */
+
+.hospital-ai-section {
+  background: var(--ivory);
+}
+
+.hospital-department-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 45px;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.hospital-department-grid article {
+  padding: 30px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.hospital-department-grid article > span {
+  color: var(--pink);
+  font-size: 12px;
+}
+
+.hospital-department-grid h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 400;
+  margin: 22px 0 12px;
+  color: var(--charcoal);
+}
+
+.hospital-department-grid p {
+  color: var(--grey);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Doctor assignment */
+
+.hospital-assignment {
+  background: var(--beige);
+}
+
+/* Execution screenshot */
+
+.hospital-execution {
+  background: var(--ivory);
+}
+
+/* Email notification */
+
+.hospital-output {
+  background: var(--beige);
+}
+
+.hospital-email-card {
+  max-width: 780px;
+  margin-top: 40px;
+  padding: 38px;
+  background: var(--ivory);
+  border: 1px solid var(--line);
+}
+
+.hospital-email-card > span {
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.hospital-email-card h3 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  font-weight: 400;
+  margin: 22px 0 14px;
+  color: var(--charcoal);
+}
+
+.hospital-email-card > p {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.hospital-email-example {
+  margin-top: 25px;
+  padding: 25px;
+  background: #F1ECE6;
+  border-left: 2px solid var(--pink);
+}
+
+.hospital-email-example p {
+  color: var(--grey);
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 12px;
+}
+
+.hospital-email-card small {
+  display: block;
+  margin-top: 18px;
+  color: var(--grey);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* Learning */
+
+.hospital-learning {
+  background: var(--ivory);
+}
+
+.hospital-learning-list,
+.hospital-future-list {
+  margin-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
+.hospital-learning-item,
+.hospital-future-item {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 20px;
+  padding: 23px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.hospital-learning-item span,
+.hospital-future-item span {
+  color: var(--pink);
+  font-size: 12px;
+}
+
+.hospital-learning-item p,
+.hospital-future-item p {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Future scope */
+
+.hospital-future {
+  background: var(--beige);
+}
+
+/* Technologies */
+
+.hospital-technologies {
+  background: var(--ivory);
+}
+
+.hospital-footer {
+  background: var(--ivory);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .hospital-hero {
+    padding-top: 55px;
+  }
+
+  .hospital-problem-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hospital-problem-grid article + article {
+    border-left: none;
+    border-top: 1px solid var(--line);
+  }
+
+  .hospital-problem-grid article {
+    padding: 28px;
+  }
+
+  .hospital-step {
+    grid-template-columns: 45px 1fr;
+    gap: 15px;
+  }
+
+  .hospital-step-content h3 {
+    font-size: 25px;
+  }
+
+  .hospital-department-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hospital-workflow-figure,
+  .hospital-execution-figure {
+    padding: 10px;
+  }
+
+  .hospital-email-card {
+    padding: 25px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .hospital-step {
+    grid-template-columns: 30px 1fr;
+    gap: 12px;
+    padding: 28px 0;
+  }
+
+  .hospital-learning-item,
+  .hospital-future-item {
+    grid-template-columns: 35px 1fr;
+    gap: 12px;
+  }
+
+  .hospital-hero-note {
+    padding: 17px;
+  }
+
+  .hospital-hero-note p {
+    font-size: 18px;
+  }
+
+  .hospital-email-example {
+    padding: 18px;
+  }
+
+}

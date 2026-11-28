@@ -1,0 +1,504 @@
+
+/* =====================================
+   EXPLORATORY DATA ANALYSIS PROJECT
+===================================== */
+
+.eda-project {
+  background: var(--ivory);
+}
+
+.eda-hero {
+  padding-top: 65px;
+  padding-bottom: 80px;
+}
+
+.eda-hero h1 {
+  max-width: 1100px;
+}
+
+.eda-hero-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 850px;
+  margin-top: 45px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.eda-hero-info > div {
+  padding: 20px 15px 20px 0;
+}
+
+.eda-hero-info > div + div {
+  padding-left: 20px;
+  border-left: 1px solid var(--line);
+}
+
+.eda-hero-info span,
+.eda-dataset-card > span,
+.eda-library-note > span {
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.eda-hero-info p {
+  color: var(--charcoal);
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* Overview */
+
+.eda-overview {
+  background: var(--ivory);
+}
+
+/* Univariate */
+
+.eda-univariate {
+  background: var(--beige);
+}
+
+.eda-dataset-card {
+  margin-top: 40px;
+  padding: 32px;
+  background: var(--ivory);
+  border: 1px solid var(--line);
+}
+
+.eda-dataset-card h3 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: 400;
+  color: var(--charcoal);
+  margin: 18px 0 12px;
+}
+
+.eda-dataset-card > p {
+  max-width: 750px;
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.eda-column-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 24px;
+}
+
+.eda-column-tags span {
+  padding: 9px 13px;
+  background: #F0EBE5;
+  color: var(--grey);
+  font-size: 12px;
+}
+
+/* Individual analysis steps */
+
+.eda-analysis-list {
+  margin-top: 45px;
+  border-top: 1px solid var(--line);
+}
+
+.eda-analysis-step {
+  display: grid;
+  grid-template-columns: 75px 1fr;
+  gap: 25px;
+  padding: 38px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.eda-step-number {
+  color: var(--pink);
+  font-size: 13px;
+  letter-spacing: 1.5px;
+}
+
+.eda-step-content h3 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  font-weight: 400;
+  color: var(--charcoal);
+  margin: 0 0 15px;
+}
+
+.eda-step-content > p {
+  max-width: 850px;
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.eda-step-content ul {
+  padding-left: 20px;
+  margin-top: 20px;
+}
+
+.eda-step-content li {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 4px;
+}
+
+.eda-insight {
+  max-width: 850px;
+  margin-top: 25px;
+  padding: 20px 23px;
+  background: #F0E9E4;
+  border-left: 2px solid var(--pink);
+}
+
+.eda-insight span {
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.3px;
+}
+
+.eda-insight p {
+  color: var(--charcoal);
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.7;
+  margin: 10px 0 0;
+}
+
+/* Statistical results */
+
+.eda-statistics {
+  background: var(--ivory);
+}
+
+.eda-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 40px;
+  border: 1px solid var(--line);
+}
+
+.eda-stat-grid article {
+  padding: 25px 20px;
+  background: var(--beige);
+}
+
+.eda-stat-grid article + article {
+  border-left: 1px solid var(--line);
+}
+
+.eda-stat-grid article > span {
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.4px;
+}
+
+.eda-stat-grid h3 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: 400;
+  color: var(--charcoal);
+  margin: 16px 0 8px;
+}
+
+.eda-stat-grid p {
+  color: var(--grey);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.eda-five-number {
+  max-width: 750px;
+  margin-top: 40px;
+  padding: 30px;
+  border: 1px solid var(--line);
+}
+
+.eda-five-number h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 400;
+  margin: 0 0 22px;
+  color: var(--charcoal);
+}
+
+.eda-summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+
+.eda-summary-row:last-child {
+  border-bottom: none;
+}
+
+.eda-summary-row span {
+  color: var(--grey);
+}
+
+.eda-summary-row strong {
+  color: var(--charcoal);
+  font-weight: 500;
+}
+
+/* Automated profiling */
+
+.eda-profiling {
+  background: var(--beige);
+}
+
+.eda-library-note {
+  max-width: 850px;
+  margin-top: 40px;
+  padding: 30px;
+  background: var(--ivory);
+  border: 1px solid var(--line);
+}
+
+.eda-library-note h3 {
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--charcoal);
+  margin: 15px 0;
+}
+
+.eda-library-note > p {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.eda-library-note pre {
+  margin-top: 25px;
+  padding: 22px;
+  background: #F0EBE5;
+  color: var(--charcoal);
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  line-height: 1.9;
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
+
+/* Profiling features */
+
+.eda-profiling-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 45px;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.eda-profile-feature {
+  min-height: 200px;
+  padding: 28px;
+  background: var(--ivory);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.eda-profile-feature > span {
+  color: var(--pink);
+  font-size: 12px;
+}
+
+.eda-profile-feature h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 400;
+  color: var(--charcoal);
+  margin: 20px 0 12px;
+}
+
+.eda-profile-feature p {
+  color: var(--grey);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* Comparison */
+
+.eda-comparison {
+  background: var(--ivory);
+}
+
+.eda-comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 40px;
+  border: 1px solid var(--line);
+}
+
+.eda-comparison-grid article {
+  padding: 35px;
+  background: var(--beige);
+}
+
+.eda-comparison-grid article + article {
+  border-left: 1px solid var(--line);
+}
+
+.eda-comparison-grid article > span {
+  color: var(--pink);
+  font-size: 10px;
+  letter-spacing: 1.4px;
+}
+
+.eda-comparison-grid h3 {
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: 400;
+  margin: 20px 0;
+  color: var(--charcoal);
+}
+
+.eda-comparison-grid ul {
+  padding-left: 20px;
+}
+
+.eda-comparison-grid li {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 6px;
+}
+
+/* Learnings */
+
+.eda-learning {
+  background: var(--beige);
+}
+
+.eda-learning-list,
+.eda-future-list {
+  margin-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
+.eda-learning-item,
+.eda-future-item {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 20px;
+  padding: 23px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.eda-learning-item span,
+.eda-future-item span {
+  color: var(--pink);
+  font-size: 12px;
+}
+
+.eda-learning-item p,
+.eda-future-item p {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Future */
+
+.eda-future {
+  background: var(--ivory);
+}
+
+.eda-footer {
+  background: var(--ivory);
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+  .eda-stat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .eda-stat-grid article:nth-child(3) {
+    border-left: none;
+    border-top: 1px solid var(--line);
+  }
+
+  .eda-stat-grid article:nth-child(4) {
+    border-top: 1px solid var(--line);
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .eda-hero {
+    padding-top: 55px;
+  }
+
+  .eda-hero-info {
+    grid-template-columns: 1fr;
+  }
+
+  .eda-hero-info > div + div {
+    padding-left: 0;
+    border-left: none;
+    border-top: 1px solid var(--line);
+  }
+
+  .eda-analysis-step {
+    grid-template-columns: 45px 1fr;
+    gap: 15px;
+  }
+
+  .eda-step-content h3 {
+    font-size: 25px;
+  }
+
+  .eda-profiling-grid,
+  .eda-comparison-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .eda-comparison-grid article + article {
+    border-left: none;
+    border-top: 1px solid var(--line);
+  }
+
+  .eda-profile-feature {
+    min-height: auto;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .eda-analysis-step {
+    grid-template-columns: 30px 1fr;
+    gap: 12px;
+    padding: 28px 0;
+  }
+
+  .eda-stat-grid h3 {
+    font-size: 25px;
+  }
+
+  .eda-stat-grid article {
+    padding: 20px 13px;
+  }
+
+  .eda-dataset-card,
+  .eda-library-note,
+  .eda-five-number {
+    padding: 20px;
+  }
+
+  .eda-learning-item,
+  .eda-future-item {
+    grid-template-columns: 35px 1fr;
+    gap: 12px;
+  }
+
+}
