@@ -291,13 +291,12 @@ function Projects() {
                 <div className="project-links">
 
                   {project.detailsUrl && (
-                    <a
-                      href={project.detailsUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
+                    <Link
+                      to={project.detailsUrl}
+                      className="project-details-link"
                     >
                       View Project Details <span>↗</span>
-                    </a>
+                    </Link>
                   )}
 
                   {project.githubUrl && (
