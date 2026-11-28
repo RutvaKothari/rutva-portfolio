@@ -406,7 +406,7 @@ function Portfolio() {
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/rutva-portfolio">
       <Routes>
 
         {/* Main Portfolio */}
@@ -420,6 +420,7 @@ function App() {
           path="/projects/quora-duplicate-detection"
           element={<QuoraProject />}
         />
+
         <Route
           path="/projects/game-of-thrones"
           element={<GameOfThronesProject />}
