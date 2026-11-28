@@ -15,7 +15,8 @@ import {
 import {
   BrowserRouter,
   Routes,
-  Route
+  Route,
+  Link
 } from 'react-router-dom';
 import profilePhoto from './assets/Rutva Kothari Avtar.png';
 import QuoraProject from './pages/QuoraProject';
