@@ -3,6 +3,7 @@ import React from "react";
 import "./ProjectDetails.css";
 import "./AccommodationProject.css";
 import smartStayWorkflow from "../assets/smartstay-workflow.png";
+import { Link } from 'react-router-dom';
 
 const AccommodationProject = () => {
 
@@ -625,12 +626,12 @@ const AccommodationProject = () => {
 
         </div>
 
-        <a
-          href="/#projects"
+        <Link
+          to="/#projects"
           className="footer-back-link"
         >
           Back to all projects ↗
-        </a>
+        </Link>
 
         <div className="detail-footer-bottom">
 

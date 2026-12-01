@@ -2,6 +2,7 @@
 import React from "react";
 import "./ProjectDetails.css";
 import "./HospitalAutomationProject.css";
+import { Link } from 'react-router-dom';
 
 import hospitalWorkflow from "../assets/hospital-workflow.png";
 import hospitalExecution from "../assets/hospital-automation-execution.png";
@@ -751,12 +752,13 @@ const HospitalAutomationProject = () => {
 
         </div>
 
-        <a
-          href="/#projects"
+
+        <Link
+          to="/#projects"
           className="footer-back-link"
         >
           Back to all projects ↗
-        </a>
+        </Link>
 
         <div className="detail-footer-bottom">
 

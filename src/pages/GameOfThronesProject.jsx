@@ -2,6 +2,7 @@
 import React from "react";
 import "./ProjectDetails.css";
 import "./GameOfThronesProject.css";
+import { Link } from 'react-router-dom';
 
 const GameOfThronesProject = () => {
 
@@ -619,12 +620,12 @@ const GameOfThronesProject = () => {
 
         </div>
 
-        <a
-          href="/#projects"
+        <Link
+          to="/#projects"
           className="footer-back-link"
         >
           Back to all projects ↗
-        </a>
+        </Link>
 
         <div className="detail-footer-bottom">
 

@@ -2,6 +2,7 @@
 import React from "react";
 import "./ProjectDetails.css";
 import "./UnivariateAnalysisProject.css";
+import { Link } from 'react-router-dom';
 
 const UnivariateAnalysisProject = () => {
 
@@ -561,7 +562,7 @@ const UnivariateAnalysisProject = () => {
           </p>
 
           <pre>
-{`from ydata_profiling import ProfileReport
+            {`from ydata_profiling import ProfileReport
 
 prof = ProfileReport(df)
 
@@ -781,12 +782,12 @@ prof.to_file(output_file="output.html")`}
 
         </div>
 
-        <a
-          href="/#projects"
+        <Link
+          to="/#projects"
           className="footer-back-link"
         >
           Back to all projects ↗
-        </a>
+        </Link>
 
         <div className="detail-footer-bottom">
 

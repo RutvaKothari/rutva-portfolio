@@ -2,6 +2,7 @@
 import React from "react";
 import "./ProjectDetails.css";
 import "./OllamaFunctionCallingAgent.css";
+import { Link } from 'react-router-dom';
 
 const OllamaFunctionCallingAgent = () => {
 
@@ -513,7 +514,7 @@ const OllamaFunctionCallingAgent = () => {
           <span>EXPECTED STRUCTURED RESPONSE</span>
 
           <pre>
-{`{
+            {`{
   "is_addition_request": true,
   "num1_raw": "five hundred",
   "num2_raw": "200"
@@ -575,7 +576,7 @@ const OllamaFunctionCallingAgent = () => {
           <span>PYTHON · CORE FUNCTION</span>
 
           <pre>
-{`def add_numbers(a, b):
+            {`def add_numbers(a, b):
     return a + b
 
 
@@ -850,12 +851,12 @@ def parse_number(num_str):
 
         </div>
 
-        <a
-          href="/#projects"
+        <Link
+          to="/#projects"
           className="footer-back-link"
         >
           Back to all projects ↗
-        </a>
+        </Link>
 
         <div className="detail-footer-bottom">
 
