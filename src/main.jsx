@@ -32,7 +32,7 @@ const profile = {
   email: 'rutvahkothari@gmail.com',
   linkedin: 'https://www.linkedin.com/in/rutvakothari/',
   github: 'https://github.com/RutvaKothari',
-  resume: '/Rutva Kothari Resume.pdf',
+  resume: `${import.meta.env.BASE_URL}Rutva%20Kothari%20Resume.pdf`,
 };
 
 const skillGroups = [
@@ -226,7 +226,7 @@ const projects = [
     ],
     githubUrl: "",
     liveUrl: "",
-    detailsUrl: "/projects/exploratory-data-analysis"
+    detailsUrl: "/projects/univariate-analysis"
   }
 ];
 

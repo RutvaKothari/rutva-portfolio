@@ -182,13 +182,13 @@ const UnivariateAnalysisProject = () => {
 
       <nav className="detail-nav">
 
-        <a href="/" className="detail-logo">
+        <Link to="/" className="detail-logo">
           RK<span>.</span>
-        </a>
+        </Link>
 
-        <a href="/#projects" className="back-link">
+        <Link to="/#projects" className="back-link">
           ← Back to selected work
-        </a>
+        </Link>
 
       </nav>
 
